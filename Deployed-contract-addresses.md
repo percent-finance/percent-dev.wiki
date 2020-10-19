@@ -1,10 +1,11 @@
 |                           | Mainnet addresses                          |
 |---------------------------|--------------------------------------------|
 | PCT                       | 0xbc16da9df0A22f01A16BC0620a27e7D6d6488550 |
-| PCT V                     | 0xF67A18404d15D83F5B77C3c522A7aA208F1127BE |
+| PCT QV                    | 0x4128fe23Ef23194E00405603c937b19d3e30482C |
 | Timelock                  | 0x79FAee4B277d07CE23E2387EF67ef45acC62f156 |
 | Unitroller                | 0xf47dD16553A934064509C40DC5466BBfB999528B |
 | ChainlinkPriceOracleProxy | 0x21A6297114853aEF193c83FC0271dEf69EA1b93d |
+| JumpRateModelV2           | 0x3F7C656C0C3F547Cb18D7a15318e98Ae44Ed8cbc |
 | pETH                      | 0x7b4a7FD41c688A7CB116534E341e44126eF5a0fd |
 | pUSDC                     | 0x0f69f08f872F366AD8EDdE03DAE8812619A17536 |
 | pUSDT                     | 0x2404987433ff32e32c5b0F8Fb77A74a5BcA44aCb |
@@ -13,6 +14,13 @@
 | pLINK                     | 0xc62eDC15021D1dC411Ca07b3e48eA7C57bB3B682 |
 | pYFI                      | 0x1890f366B08eBd23320758B741B5aA1359eF6F22 |
 | pSNX                      | 0xE2a41a9F32fbF1FDe95Ba2b40A24dc7384c41Fd4 |
+| pCOMP                     | 0x3Fe0359A4DcbE9c943bbc22bAc0ec5565620E30c |
+| pUNI                      | 0x3871751b7e472e3Fbb107316A77c3f43Ee1B8236 |
+| pMKR                      | 0xC98182014C90BaA26a21E991bFeC95F72bd89aEd |
+| pSUSD                     | 0x5Fc072417BB7d250831E00Fd718de4e8A0146E82 |
+| pLRC                      | 0x846630c585E6F0ff6a63c1a0F90B0F61e8327DA1 |
+| pTUSD                     | 0x290052F9074D64F06D4740F42C48168151BFB938 |
+| pBUSD                     | 0x1136568622c6fb3B768385C98167B2A0B27658ab |
 | PctPool (DAI/WETH)        | 0xfAe0ADb2d30E2a63730AC927E4e15e96D69B4aDd |
 | PctPool (USDC/WETH)       | 0xed41F2b444D72648647d6f5a124Ad15574963706 |
 | PctPool (WBTC/WETH)       | 0x0190bF688fF57B935e99487AaceBAccf450C5D4f |
