@@ -2,7 +2,9 @@
 |---------------------------|--------------------------------------------|
 | PCT                       | 0xbc16da9df0A22f01A16BC0620a27e7D6d6488550 |
 | PCT QV                    | 0x4128fe23Ef23194E00405603c937b19d3e30482C |
-| Timelock                  | 0x79FAee4B277d07CE23E2387EF67ef45acC62f156 |
+| PCT V (Old)               | 0xF67A18404d15D83F5B77C3c522A7aA208F1127BE |
+| Timelock (12hr)           | 0x894CC200DDc79292c1BBc673706903F83Ff9d787 |
+| Timelock (48hr) (Old)     | 0x79FAee4B277d07CE23E2387EF67ef45acC62f156 |
 | Unitroller                | 0xf47dD16553A934064509C40DC5466BBfB999528B |
 | ChainlinkPriceOracleProxy | 0x21A6297114853aEF193c83FC0271dEf69EA1b93d |
 | JumpRateModelV2           | 0x3F7C656C0C3F547Cb18D7a15318e98Ae44Ed8cbc |
