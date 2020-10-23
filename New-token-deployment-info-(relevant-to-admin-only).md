@@ -49,7 +49,7 @@ _Note: This can be done by any account without having to go through timelock._
 * What we need to do is to call `setTokenConfigs` in the ChainlinkPriceOracleProxy contract (through multi-sig and timelock)
 * `setTokenConfigs` params:
   * cTokenAddress: Address of the newly deployed pToken.
-  * chainlinkAggregatorAddress: ChainLink Flux Aggregator contract address (can be found here: https://market.link/search/feeds)
+  * chainlinkAggregatorAddress: ChainLink Flux Aggregator contract address (can be found here: https://docs.chain.link/docs/reference-contracts)
   * chainlinkPriceBase: Price feed base unit. `0`: invalid, `1`: USD, `2`: ETH
   * underlyingTokenDecimals: Decimals of the underlying token.
 * `setTokenConfigs` example (this function can config multiple pTokens at the same time, we are using pCOMP and pUNI as example):
