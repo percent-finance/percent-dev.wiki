@@ -1,5 +1,6 @@
 |                           | Mainnet addresses                          |
 |---------------------------|--------------------------------------------|
+| Multi-Sig                 | [0xc34c24AC7117354b484D9dCdE2F8789249d008D6](https://www.etherscan.io/address/0xc34c24AC7117354b484D9dCdE2F8789249d008D6) |
 | PCT                       | [0xbc16da9df0A22f01A16BC0620a27e7D6d6488550](https://www.etherscan.io/address/0xbc16da9df0A22f01A16BC0620a27e7D6d6488550) |
 | PCT QV                    | [0x4128fe23Ef23194E00405603c937b19d3e30482C](https://www.etherscan.io/address/0x4128fe23Ef23194E00405603c937b19d3e30482C) |
 | PCT V (Old)               | [0xF67A18404d15D83F5B77C3c522A7aA208F1127BE](https://www.etherscan.io/address/0xF67A18404d15D83F5B77C3c522A7aA208F1127BE) |
