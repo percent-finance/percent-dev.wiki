@@ -35,3 +35,4 @@
 | New pUSDC                 | [0xf5d1f052a33321d78f12cea58d869c59672bf444](https://www.etherscan.io/address/0xf5d1f052a33321d78f12cea58d869c59672bf444) |
 | New pETH                  | [0x45f157b3d3d7c415a0e40012d64465e3a0402c64](https://www.etherscan.io/address/0x45f157b3d3d7c415a0e40012d64465e3a0402c64) |
 | New pWBTC                 | [0xa6fea513f5a3afcfc2299bdb45a4ba8cd536aa0d](https://www.etherscan.io/address/0xa6fea513f5a3afcfc2299bdb45a4ba8cd536aa0d) |
+| New Comptroller           | [0xa8d6f19888d18add771b4649f8115a59b4425649](https://www.etherscan.io/address/0xa8d6f19888d18add771b4649f8115a59b4425649) |
