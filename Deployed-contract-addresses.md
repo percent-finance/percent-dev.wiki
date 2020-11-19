@@ -32,3 +32,6 @@
 | PctPool (YFI/WETH)        | [0x8124502fB129eB1B0052725CfD126e8EB0975ab1](https://www.etherscan.io/address/0x8124502fB129eB1B0052725CfD126e8EB0975ab1) |
 | PctPool (BAL/WETH)        | [0xf49A20407b92332704B5FE4942c95D7d134b843b](https://www.etherscan.io/address/0xf49A20407b92332704B5FE4942c95D7d134b843b) |
 | PctPool (PCT/WETH)        | [0x23b53026187626Ed8488e119767ACB2Fe5F8de4e](https://www.etherscan.io/address/0x23b53026187626Ed8488e119767ACB2Fe5F8de4e) |
+| New pUSDC                 | [0xf5d1f052a33321d78f12cea58d869c59672bf444](https://www.etherscan.io/address/0xf5d1f052a33321d78f12cea58d869c59672bf444) |
+| New pETH                  | [0x45f157b3d3d7c415a0e40012d64465e3a0402c64](https://www.etherscan.io/address/0x45f157b3d3d7c415a0e40012d64465e3a0402c64) |
+| New pWBTC                 | [0xa6fea513f5a3afcfc2299bdb45a4ba8cd536aa0d](https://www.etherscan.io/address/0xa6fea513f5a3afcfc2299bdb45a4ba8cd536aa0d) |
