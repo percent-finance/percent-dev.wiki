@@ -1,3 +1,5 @@
+## Main
+
 |                           | Mainnet addresses                          |
 |---------------------------|--------------------------------------------|
 | Multi-Sig                 | [0xc34c24AC7117354b484D9dCdE2F8789249d008D6](https://www.etherscan.io/address/0xc34c24AC7117354b484D9dCdE2F8789249d008D6) |
@@ -8,7 +10,11 @@
 | Timelock (48hr) (Old)     | [0x79FAee4B277d07CE23E2387EF67ef45acC62f156](https://www.etherscan.io/address/0x79FAee4B277d07CE23E2387EF67ef45acC62f156) |
 | Unitroller                | [0xf47dD16553A934064509C40DC5466BBfB999528B](https://www.etherscan.io/address/0xf47dD16553A934064509C40DC5466BBfB999528B) |
 | ChainlinkPriceOracleProxy | [0x21A6297114853aEF193c83FC0271dEf69EA1b93d](https://www.etherscan.io/address/0x21A6297114853aEF193c83FC0271dEf69EA1b93d) |
-| JumpRateModelV2           | [0x3F7C656C0C3F547Cb18D7a15318e98Ae44Ed8cbc](https://www.etherscan.io/address/0x3F7C656C0C3F547Cb18D7a15318e98Ae44Ed8cbc) |
+| New Comptroller           | [0xa8d6f19888d18add771b4649f8115a59b4425649](https://www.etherscan.io/address/0xa8d6f19888d18add771b4649f8115a59b4425649) |
+
+## Markets
+|                           | Mainnet addresses                          |
+|---------------------------|--------------------------------------------|
 | pETH                      | [0x7b4a7FD41c688A7CB116534E341e44126eF5a0fd](https://www.etherscan.io/address/0x7b4a7FD41c688A7CB116534E341e44126eF5a0fd) |
 | pUSDC                     | [0x0f69f08f872F366AD8EDdE03DAE8812619A17536](https://www.etherscan.io/address/0x0f69f08f872F366AD8EDdE03DAE8812619A17536) |
 | pUSDT                     | [0x2404987433ff32e32c5b0F8Fb77A74a5BcA44aCb](https://www.etherscan.io/address/0x2404987433ff32e32c5b0F8Fb77A74a5BcA44aCb) |
@@ -24,6 +30,28 @@
 | pLRC                      | [0x846630c585E6F0ff6a63c1a0F90B0F61e8327DA1](https://www.etherscan.io/address/0x846630c585E6F0ff6a63c1a0F90B0F61e8327DA1) |
 | pTUSD                     | [0x290052F9074D64F06D4740F42C48168151BFB938](https://www.etherscan.io/address/0x290052F9074D64F06D4740F42C48168151BFB938) |
 | pBUSD                     | [0x1136568622c6fb3B768385C98167B2A0B27658ab](https://www.etherscan.io/address/0x1136568622c6fb3B768385C98167B2A0B27658ab) |
+| New pUSDC                 | [0xf5d1f052a33321d78f12cea58d869c59672bf444](https://www.etherscan.io/address/0xf5d1f052a33321d78f12cea58d869c59672bf444) |
+| New pETH                  | [0x45f157b3d3d7c415a0e40012d64465e3a0402c64](https://www.etherscan.io/address/0x45f157b3d3d7c415a0e40012d64465e3a0402c64) |
+| New pWBTC                 | [0xa6fea513f5a3afcfc2299bdb45a4ba8cd536aa0d](https://www.etherscan.io/address/0xa6fea513f5a3afcfc2299bdb45a4ba8cd536aa0d) |
+
+
+## Interest Rate Models
+
+|                           | Mainnet addresses                          |
+|---------------------------|--------------------------------------------|
+| JumpRateModelV2           | [0x3F7C656C0C3F547Cb18D7a15318e98Ae44Ed8cbc](https://www.etherscan.io/address/0x3F7C656C0C3F547Cb18D7a15318e98Ae44Ed8cbc) |
+| Stable 1                  | [0x60a5d5a4499f227ee75f82946e3146b6a55531ee](https://www.etherscan.io/address/0x60a5d5a4499f227ee75f82946e3146b6a55531ee) |
+| Stable 2                  | [0xcf6c862109e07ca961c8aaccf99200a414c07d70](https://www.etherscan.io/address/0xcf6c862109e07ca961c8aaccf99200a414c07d70) |
+| ETH                       | [0xa4a5a4e04e0dfe6c792b3b8a71e818e263ed8678](https://www.etherscan.io/address/0xa4a5a4e04e0dfe6c792b3b8a71e818e263ed8678) |
+| wBTC                      | [0x1f6d784f1001d9d406031869919a076c23bc210a](https://www.etherscan.io/address/0x1f6d784f1001d9d406031869919a076c23bc210a) |
+| Other1                    | [0xf6d5fb3f34e34dc64c339b0803cc9e741da00a11](https://www.etherscan.io/address/0xf6d5fb3f34e34dc64c339b0803cc9e741da00a11) |
+| Other2                    | [0x2c2a712308b27a17607407d3f580b4ba571261e3](https://www.etherscan.io/address/0x2c2a712308b27a17607407d3f580b4ba571261e3) |
+
+
+## Archived
+
+|                           | Mainnet addresses                          |
+|---------------------------|--------------------------------------------|
 | PctPool (DAI/WETH)        | [0xfAe0ADb2d30E2a63730AC927E4e15e96D69B4aDd](https://www.etherscan.io/address/0xfAe0ADb2d30E2a63730AC927E4e15e96D69B4aDd) |
 | PctPool (USDC/WETH)       | [0xed41F2b444D72648647d6f5a124Ad15574963706](https://www.etherscan.io/address/0xed41F2b444D72648647d6f5a124Ad15574963706) |
 | PctPool (WBTC/WETH)       | [0x0190bF688fF57B935e99487AaceBAccf450C5D4f](https://www.etherscan.io/address/0x0190bF688fF57B935e99487AaceBAccf450C5D4f) |
@@ -32,7 +60,3 @@
 | PctPool (YFI/WETH)        | [0x8124502fB129eB1B0052725CfD126e8EB0975ab1](https://www.etherscan.io/address/0x8124502fB129eB1B0052725CfD126e8EB0975ab1) |
 | PctPool (BAL/WETH)        | [0xf49A20407b92332704B5FE4942c95D7d134b843b](https://www.etherscan.io/address/0xf49A20407b92332704B5FE4942c95D7d134b843b) |
 | PctPool (PCT/WETH)        | [0x23b53026187626Ed8488e119767ACB2Fe5F8de4e](https://www.etherscan.io/address/0x23b53026187626Ed8488e119767ACB2Fe5F8de4e) |
-| New pUSDC                 | [0xf5d1f052a33321d78f12cea58d869c59672bf444](https://www.etherscan.io/address/0xf5d1f052a33321d78f12cea58d869c59672bf444) |
-| New pETH                  | [0x45f157b3d3d7c415a0e40012d64465e3a0402c64](https://www.etherscan.io/address/0x45f157b3d3d7c415a0e40012d64465e3a0402c64) |
-| New pWBTC                 | [0xa6fea513f5a3afcfc2299bdb45a4ba8cd536aa0d](https://www.etherscan.io/address/0xa6fea513f5a3afcfc2299bdb45a4ba8cd536aa0d) |
-| New Comptroller           | [0xa8d6f19888d18add771b4649f8115a59b4425649](https://www.etherscan.io/address/0xa8d6f19888d18add771b4649f8115a59b4425649) |
