@@ -15,24 +15,22 @@
 ## Markets
 |                           | Mainnet addresses                          |
 |---------------------------|--------------------------------------------|
-| pETH                      | [0x7b4a7FD41c688A7CB116534E341e44126eF5a0fd](https://www.etherscan.io/address/0x7b4a7FD41c688A7CB116534E341e44126eF5a0fd) |
-| pUSDC                     | [0x0f69f08f872F366AD8EDdE03DAE8812619A17536](https://www.etherscan.io/address/0x0f69f08f872F366AD8EDdE03DAE8812619A17536) |
-| pUSDT                     | [0x2404987433ff32e32c5b0F8Fb77A74a5BcA44aCb](https://www.etherscan.io/address/0x2404987433ff32e32c5b0F8Fb77A74a5BcA44aCb) |
-| pDAI                      | [0xa446d7789f2c1daeE6b9377aDD622A8dFe3c95Ba](https://www.etherscan.io/address/0xa446d7789f2c1daeE6b9377aDD622A8dFe3c95Ba) |
-| pWBTC                     | [0xA5AeA6Ca2c82a058F4c495b5fB46bE4B045cCa95](https://www.etherscan.io/address/0xA5AeA6Ca2c82a058F4c495b5fB46bE4B045cCa95) |
 | pLINK                     | [0xc62eDC15021D1dC411Ca07b3e48eA7C57bB3B682](https://www.etherscan.io/address/0xc62eDC15021D1dC411Ca07b3e48eA7C57bB3B682) |
-| pYFI                      | [0x1890f366B08eBd23320758B741B5aA1359eF6F22](https://www.etherscan.io/address/0x1890f366B08eBd23320758B741B5aA1359eF6F22) |
 | pSNX                      | [0xE2a41a9F32fbF1FDe95Ba2b40A24dc7384c41Fd4](https://www.etherscan.io/address/0xE2a41a9F32fbF1FDe95Ba2b40A24dc7384c41Fd4) |
 | pCOMP                     | [0x3Fe0359A4DcbE9c943bbc22bAc0ec5565620E30c](https://www.etherscan.io/address/0x3Fe0359A4DcbE9c943bbc22bAc0ec5565620E30c) |
 | pUNI                      | [0x3871751b7e472e3Fbb107316A77c3f43Ee1B8236](https://www.etherscan.io/address/0x3871751b7e472e3Fbb107316A77c3f43Ee1B8236) |
 | pMKR                      | [0xC98182014C90BaA26a21E991bFeC95F72bd89aEd](https://www.etherscan.io/address/0xC98182014C90BaA26a21E991bFeC95F72bd89aEd) |
 | pSUSD                     | [0x5Fc072417BB7d250831E00Fd718de4e8A0146E82](https://www.etherscan.io/address/0x5Fc072417BB7d250831E00Fd718de4e8A0146E82) |
 | pLRC                      | [0x846630c585E6F0ff6a63c1a0F90B0F61e8327DA1](https://www.etherscan.io/address/0x846630c585E6F0ff6a63c1a0F90B0F61e8327DA1) |
-| pTUSD                     | [0x290052F9074D64F06D4740F42C48168151BFB938](https://www.etherscan.io/address/0x290052F9074D64F06D4740F42C48168151BFB938) |
 | pBUSD                     | [0x1136568622c6fb3B768385C98167B2A0B27658ab](https://www.etherscan.io/address/0x1136568622c6fb3B768385C98167B2A0B27658ab) |
-| New pUSDC                 | [0xf5d1f052a33321d78f12cea58d869c59672bf444](https://www.etherscan.io/address/0xf5d1f052a33321d78f12cea58d869c59672bf444) |
-| New pETH                  | [0x45f157b3d3d7c415a0e40012d64465e3a0402c64](https://www.etherscan.io/address/0x45f157b3d3d7c415a0e40012d64465e3a0402c64) |
-| New pWBTC                 | [0xa6fea513f5a3afcfc2299bdb45a4ba8cd536aa0d](https://www.etherscan.io/address/0xa6fea513f5a3afcfc2299bdb45a4ba8cd536aa0d) |
+| pETH                      | [0x45f157b3d3d7c415a0e40012d64465e3a0402c64](https://www.etherscan.io/address/0x45f157b3d3d7c415a0e40012d64465e3a0402c64) |
+| pWBTC                     | [0xa6fea513f5a3afcfc2299bdb45a4ba8cd536aa0d](https://www.etherscan.io/address/0xa6fea513f5a3afcfc2299bdb45a4ba8cd536aa0d) |
+| pUSDC                     | [0xe6642cb9e297cf3f6e944377e39b44cbb9e04607](https://www.etherscan.io/address/0xe6642cb9e297cf3f6e944377e39b44cbb9e04607) |
+| pYFI                      | [0x87cca844f95e4e649aa8f5b8f3704ca47a1ff3b2](https://www.etherscan.io/address/0x87cca844f95e4e649aa8f5b8f3704ca47a1ff3b2) |
+| pUSDT                     | [0x82b6b77e5629523fb276735e4fa86190c943d18c](https://www.etherscan.io/address/0x82b6b77e5629523fb276735e4fa86190c943d18c) |
+| pDAI                      | [0xf5426843f197d949481f89d3abf23a210037a832](https://www.etherscan.io/address/0xf5426843f197d949481f89d3abf23a210037a832) |
+| pTUSD                     | [0x5a5583c1bff25b20cd8e0c03201bfcfa341aacb5](https://www.etherscan.io/address/0x5a5583c1bff25b20cd8e0c03201bfcfa341aacb5) |
+
 
 
 ## Interest Rate Models
@@ -60,3 +58,11 @@
 | PctPool (YFI/WETH)        | [0x8124502fB129eB1B0052725CfD126e8EB0975ab1](https://www.etherscan.io/address/0x8124502fB129eB1B0052725CfD126e8EB0975ab1) |
 | PctPool (BAL/WETH)        | [0xf49A20407b92332704B5FE4942c95D7d134b843b](https://www.etherscan.io/address/0xf49A20407b92332704B5FE4942c95D7d134b843b) |
 | PctPool (PCT/WETH)        | [0x23b53026187626Ed8488e119767ACB2Fe5F8de4e](https://www.etherscan.io/address/0x23b53026187626Ed8488e119767ACB2Fe5F8de4e) |
+| pUSDC v2                  | [0xf5d1f052a33321d78f12cea58d869c59672bf444](https://www.etherscan.io/address/0xf5d1f052a33321d78f12cea58d869c59672bf444) |
+| pETH                      | [0x7b4a7FD41c688A7CB116534E341e44126eF5a0fd](https://www.etherscan.io/address/0x7b4a7FD41c688A7CB116534E341e44126eF5a0fd) |
+| pUSDC v1                  | [0x0f69f08f872F366AD8EDdE03DAE8812619A17536](https://www.etherscan.io/address/0x0f69f08f872F366AD8EDdE03DAE8812619A17536) |
+| pUSDT                     | [0x2404987433ff32e32c5b0F8Fb77A74a5BcA44aCb](https://www.etherscan.io/address/0x2404987433ff32e32c5b0F8Fb77A74a5BcA44aCb) |
+| pDAI                      | [0xa446d7789f2c1daeE6b9377aDD622A8dFe3c95Ba](https://www.etherscan.io/address/0xa446d7789f2c1daeE6b9377aDD622A8dFe3c95Ba) |
+| pTUSD                     | [0x290052F9074D64F06D4740F42C48168151BFB938](https://www.etherscan.io/address/0x290052F9074D64F06D4740F42C48168151BFB938) |
+| pYFI                      | [0x1890f366B08eBd23320758B741B5aA1359eF6F22](https://www.etherscan.io/address/0x1890f366B08eBd23320758B741B5aA1359eF6F22) |
+| pWBTC                     | [0xA5AeA6Ca2c82a058F4c495b5fB46bE4B045cCa95](https://www.etherscan.io/address/0xA5AeA6Ca2c82a058F4c495b5fB46bE4B045cCa95) |
